@@ -1,8 +1,9 @@
 import type { ImageMetadata } from "astro";
 import mana from "../assets/projects/mana.png";
 import cajarapida from "../assets/projects/cajarapida.png";
+import ericterlecki from "../assets/projects/ericterlecki.png";
 
-/** Proyectos propios en línea. Se muestran primero, entre los destacados. */
+/** Trabajos en línea, propios y de clientes. Se muestran primero, entre los destacados. */
 export type Project = {
   id: string;
   name: string;
@@ -38,5 +39,15 @@ export const projects: Project[] = [
     urlLabel: "cajarapida.net",
     image: cajarapida,
     frame: "#faf6ef",
+  },
+  {
+    id: "ericterlecki",
+    name: "Eric Terlecki",
+    kind: "Sitio web y apps",
+    note: "Sitio del psicólogo: consultas, artículos y cinco apps gratuitas.",
+    url: "https://ericterlecki.vercel.app/",
+    urlLabel: "ericterlecki.vercel.app",
+    image: ericterlecki,
+    frame: "#fcf9f3",
   },
 ];

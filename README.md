@@ -29,8 +29,8 @@ src/
   components/WhatsAppButton.astro Botón que muestra el WhatsApp solo a personas
   components/Footer.astro         Pie con redes
   lib/profile.ts                  Nombre, título, años de experiencia, WhatsApp y redes
-  lib/projects.ts                 Proyectos propios en línea (destacados)
-  lib/archive.ts                  Trabajos para clientes (visor); `featured` los destaca
+  lib/projects.ts                 Trabajos en línea, propios y de clientes (destacados)
+  lib/archive.ts                  Trabajos que se ven en el visor; `featured` los destaca
   assets/projects/                Capturas de los proyectos (optimizadas por Astro)
   assets/archive/thumbs/          Miniaturas 4:3 de los trabajos (recortes de los diseños completos)
   assets/archive/covers/          Portadas 16:10 de los trabajos destacados
@@ -47,8 +47,8 @@ Las URLs viejas (`/archivo/`, `/en/`, `/en/archive/`) redirigen a `/`.
 | Qué | Dónde |
 |---|---|
 | Nombre, título, WhatsApp y redes | `src/lib/profile.ts` |
-| Proyectos propios | `src/lib/projects.ts` |
-| Trabajos para clientes | `src/lib/archive.ts` |
+| Trabajos en línea (propios y de clientes) | `src/lib/projects.ts` |
+| Trabajos para clientes (visor) | `src/lib/archive.ts` |
 
 Cada trabajo necesita su miniatura en `src/assets/archive/thumbs/<id>.jpg`. Para destacarlo:
 `featured: true`, una portada 16:10 en `src/assets/archive/covers/<id>.jpg`, un tipo (`kind`)

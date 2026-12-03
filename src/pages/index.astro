@@ -83,14 +83,14 @@ const zoom = "h-full w-full object-cover object-top transition duration-500 ease
     <ul class="mt-6 grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-6">
       {
         projects.map((project) => (
-          <li class="sm:col-span-3">
+          <li class="sm:col-span-2">
             <a href={project.url} target="_blank" rel="noopener noreferrer" class="group block">
               <div class:list={[frame, "aspect-[16/10]"]} style={project.frame ? `background-color:${project.frame}` : undefined}>
                 <Image
                   src={project.image}
                   alt={`Captura de ${project.name}`}
                   widths={[480, 720, 960, 1440]}
-                  sizes="(min-width: 1024px) 28rem, (min-width: 640px) 45vw, 100vw"
+                  sizes="(min-width: 1024px) 19rem, (min-width: 640px) 30vw, 100vw"
                   loading="lazy"
                   class={zoom}
                 />
